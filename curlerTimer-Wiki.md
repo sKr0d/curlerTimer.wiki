@@ -1,4 +1,4 @@
-Welcome to the curlerTimer wiki!
+## Table of Contents ##
 
 * [Overview](https://github.com/sKr0d/curlerTimer/wiki/Overview)
 * Requirements
