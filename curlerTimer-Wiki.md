@@ -1,6 +1,6 @@
 ## Table of Contents ##
 
-* [Overview](https://github.com/sKr0d/curlerTimer/wiki/Overview)
+* [Overview and back story](https://github.com/sKr0d/curlerTimer/wiki/Overview)
 * Requirements
 * Data Flow Diagram
 * Parts List
