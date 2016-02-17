@@ -1,6 +1,6 @@
 Welcome to the curlerTimer wiki!
 
-+Overview+
++Overview
 +Requirements
 +Data Flow Diagram
 +Parts List
